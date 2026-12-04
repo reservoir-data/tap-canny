@@ -74,9 +74,6 @@ ignore = [
   "DJ",     # flake8-django
   "ISC001", # single-line-implicit-string-concatenation
 ]
-per-file-ignores."noxfile.py" = [
-  "ANN",
-]
 per-file-ignores."tests/*" = [
   "ANN201", # missing-return-type-public-function
   "COM812", # missing-trailing-comma
@@ -126,7 +123,7 @@ requires = [
 env_list = [
   "dependencies",
   "typing",
-  { prefix = "3.", start = 12 },
+  { prefix = "3.", start = 13 },
 ]
 [tool.tox.env]
 dependencies.dependency_groups = [ "dev" ]

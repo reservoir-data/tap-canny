@@ -92,7 +92,7 @@ tox run-parallel
 You can also test the `tap-canny` CLI interface directly:
 
 ```bash
-hatch run sync:console -- --about --format=json
+uv run tap-canny --about --format=json
 ```
 
 ### Testing with [Meltano](https://www.meltano.com)
