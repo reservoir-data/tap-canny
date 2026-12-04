@@ -23,12 +23,6 @@ jobs:
       pull-requests: read
     with:
       pre-commit: true
-      runtime-paths: |
-        tap_canny/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_CANNY_API_KEY=${{ secrets.TAP_CANNY_API_KEY }}

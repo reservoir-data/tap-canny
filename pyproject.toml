@@ -61,7 +61,7 @@ preview = true
 [tool.ruff]
 line-length = 88
 src = [
-  "tap_canny",
+  "src",
   "tests",
 ]
 [tool.ruff.lint]
@@ -130,11 +130,11 @@ env_list = [
 ]
 [tool.tox.env]
 dependencies.dependency_groups = [ "dev" ]
-dependencies.commands = [ [ "deptry", "." ] ]
+dependencies.commands = [ [ "deptry", "src" ] ]
 typing.dependency_groups = [ "testing", "typing" ]
 typing.commands = [
-  [ "mypy", { replace = "posargs", default = [ "tap_canny", "tests" ], extend = true } ],
-  [ "ty", "check", { replace = "posargs", default = [ "tap_canny", "tests" ], extend = true } ],
+  [ "mypy", { replace = "posargs", default = [ "src", "tests" ], extend = true } ],
+  [ "ty", "check", { replace = "posargs", default = [ "src", "tests" ], extend = true } ],
 ]
 [tool.tox.env_run_base]
 runner = "uv-venv-lock-runner"

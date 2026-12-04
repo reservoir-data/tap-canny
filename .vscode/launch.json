@@ -9,7 +9,7 @@
             "type": "python",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "program": "tap_canny",
+            "program": "src/tap_canny",
             "args": [
                 "--config",
                 ".secrets/config.json",
