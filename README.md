@@ -89,6 +89,12 @@ Run all tests:
 tox run-parallel
 ```
 
+You can also test the `tap-canny` CLI interface directly:
+
+```bash
+uv run tap-canny --about --format=json
+```
+
 ### Testing with [Meltano](https://www.meltano.com)
 
 _**Note:** This tap will work in any Singer environment and does not require Meltano.
