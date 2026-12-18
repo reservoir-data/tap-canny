@@ -27,7 +27,7 @@ class CannyPaginator(OffsetPaginator):
             True if there are more pages to fetch.
         """
         data = response.json()
-        return data.get("has_more", False)  # type: ignore[no-any-return]
+        return data.get("has_more", False)  # mypy: ignore[no-any-return]
 
 
 class CannyStream(RESTStream[int]):

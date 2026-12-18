@@ -669,13 +669,13 @@ class UsersPaginator(BaseAPIPaginator[str | None]):
     def has_more(self, response: Response) -> bool:
         """Return True if there are more pages to fetch."""
         data = response.json()
-        return data.get("hasNextPage", False)  # type: ignore[no-any-return]
+        return data.get("hasNextPage", False)  # mypy: ignore[no-any-return]
 
     @override
     def get_next(self, response: Response) -> str | None:
         """Check if there are more pages."""
         data = response.json()
-        return data.get("cursor")  # type: ignore[no-any-return]
+        return data.get("cursor")  # mypy: ignore[no-any-return]
 
 
 class Users(CannyStream):

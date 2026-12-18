@@ -49,16 +49,17 @@ testing = [
   "singer-sdk[testing]",
 ]
 typing = [
-  "mypy>=2.1",
-  "ty>=0.0.50",
+  "mypy>=2.5",
+  "ty>=1.5",
 ]
 
 [tool.uv]
-required-version = ">=0.5.19"
+required-version = ">=0.13"
 prerelease = "allow"
 preview = true
 
 [tool.ruff]
+required-version = ">=0.17.8"
 line-length = 88
 src = [
   "src",
